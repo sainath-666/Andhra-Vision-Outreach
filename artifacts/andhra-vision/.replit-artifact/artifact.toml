@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Andhra Vision Outreach"
+version = "1.0.0"
+id = "artifacts/andhra-vision"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24944
+
+[services.development]
+run = "pnpm --filter @workspace/andhra-vision run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/andhra-vision", "run", "build" ]
+publicDir = "artifacts/andhra-vision/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24944"
+BASE_PATH = "/"

@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "_Y7zkg0bU38H9erWWQFrf"
+uri = "file://artifacts/andhra-vision/src/assets/images/screening.png"
+type = "image"
+title = "rural eye screening scene"
+
+[[generated]]
+id = "pDWadlBopfOzy-5-8VV5D"
+uri = "file://artifacts/andhra-vision/src/assets/images/dashboard.png"
+type = "image"
+title = "medical tablet dashboard"
+
+[[generated]]
+id = "gpUDmc2Pztg8EK9kOkZWX"
+uri = "file://artifacts/andhra-vision/src/assets/images/map-abstract.png"
+type = "image"
+title = "abstract data map"
